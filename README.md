@@ -1,4 +1,4 @@
-# Hi, I'm Amanuel Demelash
+Hi, I'm Amanuel Demelash
 
 I'm a Computer Engineering student at San Jose State University interested in embedded systems, FPGA development, computer architecture, and systems programming.
 
@@ -20,19 +20,4 @@ I'm a Computer Engineering student at San Jose State University interested in em
 
 ## Contact
 - Email: aamanuelad3@gmail.com
-- LinkedIn: linkedin.com/in/amanuel-demelash## Hi there 👋
-
-<!--
-**AmanAD3/AmanAD3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- LinkedIn: linkedin.com/in/amanuel-demelash## 
